@@ -128,8 +128,8 @@ export const features = [
     {
       id: "1",
       title: "Overdrive",
-      priceMonthly: 65,
-      priceYearly: 49,
+      priceMonthly: 35,
+      priceYearly: 149,
       caption: "Most popular plan",
       features: [
         "All Starter features",
